@@ -53,6 +53,7 @@ The third-party ecosystem is still forming. As of August 19, 2026, a small numbe
 - [Origin CLI](https://cursor.com/docs/origin/cli) - Official CLI. Covers repos, PRs, review threads (`origin pr thread list|resolve|reopen|reply`), rulesets, SSH keys, and raw API calls.
 - [Origin REST API](https://cursor.com/docs/api/origin) - REST API for building Origin Apps. Alpha maturity (`v1alpha1`), with an [OpenAPI 3.1 spec](https://cursor.com/docs/api/origin/openapi.yaml) published for codegen.
 - [@cursor/sdk](https://www.npmjs.com/package/@cursor/sdk) - Official TypeScript SDK, currently in public beta. Covers Cursor agents, not the Origin API.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 Windows is supported through WSL, with no native Windows build, per the [CLI docs](https://cursor.com/docs/origin/cli). See [Setting up Origin on Windows](guides/windows-setup.md). Run `origin auth login` to configure the HTTPS Git credential helper.
 
